@@ -1,0 +1,1 @@
+export const URL = "https://generativelanguage.googleapis.com/v1beta2/models/gemini-2.0-flash:generateContent?key=AIzaSy"
